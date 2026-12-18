@@ -1,13 +1,19 @@
+<div align="center">
+
 # Nimmerland: Containment Breach
 
-**An experimental NeoForge port of Cobblemon MissingNo, created for the Nimmerland ecosystem.**
+An experimental NeoForge port of **Cobblemon MissingNo** for Nimmerland SMP.
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62B47A)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1.265-orange)](https://neoforged.net/)
 [![Cobblemon](https://img.shields.io/badge/Cobblemon-1.8.4-blue)](https://cobblemon.com/)
-[![Mega Showdown](https://img.shields.io/badge/Mega%20Showdown-1.4-purple)](https://github.com/eslithquinn-ux/Nimmerland-Containment-Breach/blob/main/PORT-NOTES.md)
+[![Mega Showdown](https://img.shields.io/badge/Mega%20Showdown-1.4-purple)](https://github.com/eslithquinn-ux/NIMM-Containment-Breach/blob/main/PORT-NOTES.md)
 [![Status](https://img.shields.io/badge/status-experimental%20alpha-red)](PORT-NOTES.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+
+[**Installation**](#installation-and-testing) · [**Known limitations**](#known-limitations) · [**Port notes**](PORT-NOTES.md) · [**Credits**](#credits-and-license)
+
+</div>
 
 > [!WARNING]
 > **Experimental alpha. Not recommended for public or production SMP deployment.** Compilation and packaged-resource checks are not equivalent to successful in-game tests. Some features from the original mod are not yet ported.
@@ -115,7 +121,7 @@ When opening a GitHub issue, please include:
 - Relevant `latest.log` excerpts (remove sensitive information before uploading).
 - Screenshots where visuals or models are affected.
 
-[Report an issue](https://github.com/eslithquinn-ux/Nimmerland-Containment-Breach/issues)
+[Report an issue](https://github.com/eslithquinn-ux/NIMM-Containment-Breach/issues)
 
 ## Credits and license
 
